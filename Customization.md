@@ -17,19 +17,19 @@ You can customize the look of the `WeekView` in xml.
 | `firstDayOfWeek` | Monday | Set the first day of the week. First day of the week is used only when the week view is first drawn. It does not of any effect after user starts scrolling horizontally. <b>Note:</b> This method will only work if the week view is set to display more than 6 days at once. |
 | `futureBackgroundColor` | #F5F5F5 | The backgroundcolor of the future|
 | `futureWeekendBackgroundColor` | #000000 | The backgroundcolor of future weekend days |
-| `headerColumnBackground` |  | |
-| `headerColumnPadding` | 10 | |
-| `headerColumnTextColor` | #000000 | |
-| `headerRowBackgroundColor` | #FFFFFF | |
-| `headerRowPadding` | 10 | |
-| `horizontalFlingEnabled` | true | |
-| `hourHeight` | 50 | |
-| `hourSeparatorColor` | | |
-| `hourSeparatorHeight` | | |
-| `maxHourHeight` | 250 | |
-| `maxTime` | 24 | |
-| `minHourHeight` | 0 | |
-| `minTime` | 0 | |
+| `headerColumnBackground` | #FFFFFF | Background color of header column (left bar with hours)|
+| `headerColumnPadding` | 10 | Padding of header coluln |
+| `headerColumnTextColor` | #000000 | Text color of header column |
+| `headerRowBackgroundColor` | #FFFFFF | Background color of header row (top bar with dates) |
+| `headerRowPadding` | 10 | Padding of header row |
+| `horizontalFlingEnabled` | true | Whether the week view should fling horizontally |
+| `hourHeight` | 50 | The default height of an hour (can be used for zooming etc) |
+| `hourSeparatorColor` | #E6E6E6 | Color of the hourlines |
+| `hourSeparatorHeight` | 2 | Height of the hourlines |
+| `maxHourHeight` | 250 | The max height of an hour. Can be seen as max zoom level|
+| `maxTime` | 24 | The heighest hour that is shown in the view |
+| `minHourHeight` | 0 | The minimal height of an hour. Can be seen as min zoom level |
+| `minTime` | 0 | The lowest hour that is shown in the view |
 | `minOverlappingMinutes` | 0 | The minimal amount of overlap of 2 events needed to be seen as overlapping events |
 | `newEventColor` | | |
 | `newEventId` | | |
