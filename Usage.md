@@ -16,7 +16,7 @@
     ```
    - The latest version can be found by checking https://search.maven.org/#search%7Cga%7C1%7Cquivr
 
-2. Add WeekView in your xml layout.
+2. Add WeekView in your xml layout. (see [Customization](https://github.com/Quivr/Android-Week-View/wiki/Customization) for all possible attributes.)
 
     ```xml
         <com.alamkanak.weekview.WeekView
@@ -37,7 +37,7 @@
             app:headerColumnBackground="#ffffffff"/>
     ```
 
-3. Write the following code in your java file.
+3. Write the following code in your java file. 
 
     ```java
     // Get a reference for the week view in the layout.
@@ -53,7 +53,7 @@
     // Set long press listener for events.
     mWeekView.setEventLongPressListener(mEventLongPressListener);
     ```
-4. Implement the listeners according to your need.
+4. Implement the interfaces according to your need. See [Interfaces](https://github.com/Quivr/Android-Week-View/wiki/Interfaces) for all possible interfaces.)
 
 5. Provide the events for the `WeekView` in `WeekView.MonthChangeListener.onMonthChange()` callback.
 
