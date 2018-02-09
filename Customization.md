@@ -53,5 +53,5 @@ You can customize the look of the `WeekView` in xml.
 | `todayHeaderTextColor` | #2789E4 | The textcolor of the header of the current day |
 | `verticalFlingEnabled` | true | Whether the week view should fling vertically |
 | `xScrollingSpeed` | 1 | The scrolling speed factor in horizontal direction |
-| `zoomFocusPoint` | | The focused point (percentage of the view height) where the week view is zoomed around. This point will not move while zooming. You can declare it as a fraction `app:focusPoint="30%"` and if is not declared the top of the view is used. |
-| `zoomFocusPointEnabled` | | If you set this to ``false`` the zoomFocusPoint won't take effect any more while zooming. The zoom will always be focused at the center of your gesture. |
+| `zoomFocusPoint` | 0 | The focused point (percentage of the view height) where the week view is zoomed around. This point will not move while zooming. You can declare it as a fraction `app:focusPoint="30%"` and if is not declared the top of the view is used. |
+| `zoomFocusPointEnabled` | true | If you set this to ``false`` the zoomFocusPoint won't take effect any more while zooming. The zoom will always be focused at the center of your gesture. |
