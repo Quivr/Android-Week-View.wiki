@@ -15,22 +15,22 @@ You can customize the look of the `WeekView` in xml.
 | `eventTextColor` | #000000 | The text color of events |
 | `eventTextSize` | 12 | the text size on events |
 | `firstDayOfWeek` | Monday | Set the first day of the week. First day of the week is used only when the week view is first drawn. It does not of any effect after user starts scrolling horizontally. <b>Note:</b> This method will only work if the week view is set to display more than 6 days at once. |
-| `futureBackgroundColor` | | |
-| `futureWeekendBackgroundColor` | | |
-| `headerColumnBackground` | | |
-| `headerColumnPadding` | | |
-| `headerColumnTextColor` | | |
-| `headerRowBackgroundColor` | | |
-| `headerRowPadding` | | |
-| `horizontalFlingEnabled` | | |
-| `hourHeight` | | |
+| `futureBackgroundColor` | #F5F5F5 | The backgroundcolor of the future|
+| `futureWeekendBackgroundColor` | #000000 | The backgroundcolor of future weekend days |
+| `headerColumnBackground` |  | |
+| `headerColumnPadding` | 10 | |
+| `headerColumnTextColor` | #000000 | |
+| `headerRowBackgroundColor` | #FFFFFF | |
+| `headerRowPadding` | 10 | |
+| `horizontalFlingEnabled` | true | |
+| `hourHeight` | 50 | |
 | `hourSeparatorColor` | | |
 | `hourSeparatorHeight` | | |
-| `maxHourHeight` | | |
-| `maxTime` | | |
-| `minHourHeight` | | |
-| `minTime` | | |
-| `minOverlappingMinutes` | | The minimal amount of overlap of 2 events needed to be seen as overlapping events |
+| `maxHourHeight` | 250 | |
+| `maxTime` | 24 | |
+| `minHourHeight` | 0 | |
+| `minTime` | 0 | |
+| `minOverlappingMinutes` | 0 | The minimal amount of overlap of 2 events needed to be seen as overlapping events |
 | `newEventColor` | | |
 | `newEventId` | | |
 | `newEventIconResource` | | |
